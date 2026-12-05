@@ -28,7 +28,8 @@ footer{text-align:center;background:var(--wine);color:#f4dfb4;padding:38px 18px;
 <body>
 <header class="hero">
  <div class="frame">
-  <img class="radha-art" src="assets/radha-krishna.jpg" alt="Radha and Krishna devotional artwork">\n  <div class="eyebrow english">With the blessings of our families</div>
+  <img class="radha-art" src="assets/radha-krishna.jpg" alt="Radha and Krishna devotional artwork">
+  <div class="eyebrow english">With the blessings of our families</div>
   <div class="eyebrow gujarati">પરિવારજનોના આશીર્વાદ સાથે</div>
   <h1>Dr. Megha<br><span class="amp">&</span><br>Jaimin</h1>
   <p class="english">A Royal Celebration of Love & Togetherness</p>
@@ -76,11 +77,11 @@ footer{text-align:center;background:var(--wine);color:#f4dfb4;padding:38px 18px;
 </section>
 <footer><div class="eyebrow">Dr. Megha & Jaimin</div><div class="english">Your blessings are the most precious gift.</div><div class="gujarati">આપના આશીર્વાદ એ જ અમારો અમૂલ્ય ઉપહાર છે.</div></footer>
 <button class="lang" id="langBtn">ગુજરાતી</button>
-<button class="music" id="musicBtn">♫ Play Shehnai</button>
-<audio id="bgMusic" src="assets/original-shehnai-inspired-loop.wav" loop preload="none"></audio>
+<button class="music" id="musicBtn">♫ Play Music</button>
+<audio id="bgMusic" src="assets/the_mountain-atmospheric-score-444049.mp3" type="audio/wav" loop preload="none"></audio>
 <script>
 const audio=document.getElementById('bgMusic'),musicBtn=document.getElementById('musicBtn');
-musicBtn.addEventListener('click',async()=>{if(audio.paused){try{await audio.play();musicBtn.textContent='Ⅱ Pause Music'}catch(e){musicBtn.textContent='Tap to Play ♫'}}else{audio.pause();musicBtn.textContent='♫ Play Shehnai'}});
+musicBtn.addEventListener('click',async()=>{if(audio.paused){try{await audio.play();musicBtn.textContent='Ⅱ Pause Music'}catch(e){musicBtn.textContent='Tap to Play ♫'}}else{audio.pause();musicBtn.textContent='♫ Play Music'}});
 document.getElementById('langBtn').addEventListener('click',()=>{document.body.classList.toggle('gu');document.getElementById('langBtn').textContent=document.body.classList.contains('gu')?'English':'ગુજરાતી'});
 const invite='You are warmly invited to celebrate the wedding of Dr. Megha & Jaimin on Friday, 29 January 2027 at Motibag Party Plot, Saint Arnold Road, Godhra, Gujarat. Wedding events begin on 28 January 2027. Venue map: https://maps.app.goo.gl/APJVoTCCHXvyghPG7';
 document.getElementById('share').href='https://wa.me/?text='+encodeURIComponent(invite);
